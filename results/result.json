@@ -1,0 +1,16 @@
+{
+ "name": "traj_socialgan",
+ "group": "TRAJ",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "ADE not below static predictor",
+ "metric": "ADE x100",
+ "value": 3.323,
+ "chance": 3.1891,
+ "first10_loss": 0.22539,
+ "last10_loss": 0.08125,
+ "gpu_h": 0.055,
+ "gpu": "1",
+ "date": "2026-12-14 10:10",
+ "notes": "FDE 5.435; constant velocity ADE/FDE 3.552/6.631; test windows 3232; steps 8000; best-of-20 ADE 2.247"
+}
